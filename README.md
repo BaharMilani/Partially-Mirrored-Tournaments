@@ -19,7 +19,7 @@ On Linux/macOS use `python3.13 -m venv .venv` and `.venv/bin/python` instead. Th
 
 ## Optional regeneration (writable copy)
 
-- `python expand.py` regenerates the 60-matrix extension. `python analyze_extension.py`, `python correlation_ci.py` and `python plot_extension.py` regenerate analysis and a figure. The complete regeneration was not rerun for this release candidate.
+- `python expand.py` regenerates the 60-matrix extension. `python analyze_extension.py`, `python correlation_ci.py` and `python plot_extension.py` regenerate analysis and a figure. The complete regeneration was not rerun for this release preparation.
 - Original cohort: `Research_Archive/BC-PMTTP-stage12/` (see STAGE12.md).
 - K8 spectra: `Research_Archive/BC-PMTTP-stage10/` (`g++ -O3 classes.cpp -o classes` then `./classes` in that directory; see stage notes; the verification script may reference earlier stages not included here).
 - K4 certificate: `python Research_Archive/BC-PMTTP-stage5/certificate4.py`.
@@ -32,4 +32,4 @@ On Linux/macOS use `python3.13 -m venv .venv` and `.venv/bin/python` instead. Th
 
 ## Citation and rights
 
-See `CITATION.cff`. Release and DOI are pending. This candidate must remain private until the author confirms rights and selects licenses. No license is granted by this candidate. See `LICENSE_NOTICE.md`. Do not represent this subset as the full paper reproduction package.
+See `CITATION.cff`. Version 1.0.0 is prepared for publication; the GitHub release and Zenodo DOI have not yet been created. Original source code is licensed under MIT (`LICENSE`); original synthetic data and research outputs are licensed under CC BY 4.0 (`LICENSE-DATA`). See `LICENSE_NOTICE.md` for file scope and exclusions. Do not represent this subset as the full paper reproduction package.
