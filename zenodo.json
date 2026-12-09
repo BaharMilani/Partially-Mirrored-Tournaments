@@ -1,0 +1,20 @@
+{
+  "title": "Structural Deviation Spectra and Budget-Constrained Optimization in Partially Mirrored Traveling Tournaments: Synthetic Data and Structural Research Companion",
+  "creators": [
+    {
+      "name": "Milani, Bahar",
+      "affiliation": "Bandırma Onyedi Eylül University",
+      "orcid": "0000-0002-5295-4215"
+    }
+  ],
+  "description": "Curated research companion containing synthetic metric instances, fixed-reference optimization records, schedule witnesses, structural spectra, certificates, and analysis code. Not the complete private reviewer archive.",
+  "upload_type": "software",
+  "keywords": [
+    "sports scheduling",
+    "traveling tournament problem",
+    "one-factorization",
+    "graph theory",
+    "exact optimization",
+    "reproducibility"
+  ]
+}

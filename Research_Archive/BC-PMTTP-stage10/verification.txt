@@ -1,0 +1,1 @@
+All six class totals, orbit-stabilizer identities, first moments, four-cycle counts and representatives passed.

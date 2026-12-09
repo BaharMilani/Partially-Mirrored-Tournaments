@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this research companion and the associated article."
+title: "Structural Deviation Spectra and Budget-Constrained Optimization in Partially Mirrored Traveling Tournaments: Synthetic Data and Structural Research Companion"
+authors:
+  - family-names: Milani
+    given-names: Bahar
+    orcid: "https://orcid.org/0000-0002-5295-4215"
+    affiliation: "Bandırma Onyedi Eylül University"
+version: "1.0.0"
+type: software

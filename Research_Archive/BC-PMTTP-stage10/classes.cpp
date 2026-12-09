@@ -1,0 +1,11 @@
+#include <algorithm>
+#include <array>
+#include <iostream>
+#include <vector>
+#include <set>
+#include <fstream>
+using namespace std; using U=unsigned; using F=array<U,7>;
+int idx[8][8]; vector<U> ms,cur; set<F> all; vector<F> reps; U full=(1u<<28)-1;
+void match(int used,U e){if(used==255){ms.push_back(e);return;}int i=0;while(used>>i&1)i++;for(int j=i+1;j<8;j++)if(!(used>>j&1))match(used|(1<<i)|(1<<j),e|(1u<<idx[i][j]));}
+void dfs(U used){if(used==full){F f;copy(cur.begin(),cur.end(),f.begin());sort(f.begin(),f.end());all.insert(f);return;} U bit=(~used)&(used+1);for(U m:ms)if((m&bit)&&!(m&used)){cur.push_back(m);dfs(used|m);cur.pop_back();}}
+int main(){int k=0;for(int i=0;i<8;i++)for(int j=i+1;j<8;j++)idx[i][j]=idx[j][i]=k++;match(0,0);dfs(0);auto left=all;ofstream meta("classes.csv"),out("spectra.csv"),refs("representatives.csv");meta<<"class,orbit,automorphisms,four_cycles,min_positive\n";out<<"class,deviation,count\n";refs<<"class,round,mask\n";int c=0;while(!left.empty()){F f=*left.begin();set<F> orbit;array<int,8> p={0,1,2,3,4,5,6,7};do{F g{};for(int r=0;r<7;r++)for(int i=0;i<8;i++)for(int j=i+1;j<8;j++)if(f[r]>>idx[i][j]&1)g[r]|=1u<<idx[p[i]][p[j]];sort(g.begin(),g.end());orbit.insert(g);}while(next_permutation(p.begin(),p.end()));for(auto g:orbit)left.erase(g);c++;long long cnt[29]={};int cycles=0;for(int a=0;a<7;a++)for(int b=a+1;b<7;b++){U u=f[a]|f[b];int seen=0;for(int i=0;i<8;i++)if(!(seen>>i&1)){int component=1<<i;bool change=true;while(change){int old=component;for(int j=0;j<8;j++)for(int l=j+1;l<8;l++)if((u>>idx[j][l]&1)&&((component>>j&1)||(component>>l&1)))component|=(1<<j)|(1<<l);change=old!=component;}seen|=component;if(__builtin_popcount((unsigned)component)==4)cycles++;}}for(auto g:all){int a[7][7];for(int i=0;i<7;i++)for(int j=0;j<7;j++)a[i][j]=__builtin_popcount(f[i]&g[j]);array<int,7> q={0,1,2,3,4,5,6};do{int s=0;for(int i=0;i<7;i++)s+=a[i][q[i]];cnt[28-s]++;}while(next_permutation(q.begin(),q.end()));}int m=1;while(!cnt[m])m++;meta<<c<<","<<orbit.size()<<","<<40320/orbit.size()<<","<<cycles<<","<<m<<"\n";for(int b=0;b<=28;b++)out<<c<<","<<b<<","<<cnt[b]<<"\n";for(int r=0;r<7;r++)refs<<c<<","<<r+1<<","<<f[r]<<"\n";cerr<<"class "<<c<<" orbit "<<orbit.size()<<" min "<<m<<"\n";}}

@@ -1,0 +1,1 @@
+Release candidate only. No public license is granted. Author must confirm ownership and approval of original source code and generated data, including rights in any reused components. Transcribed third-party benchmark matrices and dependent results are excluded from this candidate; review permissions before distributing the separate full archive.

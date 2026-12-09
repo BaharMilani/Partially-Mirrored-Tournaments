@@ -1,0 +1,88 @@
+    cohort    family  n    mean4    mean6    mean8   ci_low  ci_high  mean_absolute
+  original clustered  5 2.316459 3.118422 3.286885 3.250707 3.322715    1627.133333
+  original euclidean  5 1.301222 1.904033 3.618594 2.674281 4.652060    1439.966667
+  original    linear  5 3.119004 4.100628 7.196162 5.901204 8.428896    2052.766667
+  original   outlier  5 0.208795 0.281449 0.522476 0.346472 0.721689     188.800000
+validation clustered 15 2.345434 3.204262 3.396293 3.338029 3.451364    1686.811111
+validation euclidean 15 1.389121 1.874119 3.530903 2.924907 4.186496    1459.644444
+validation    linear 15 2.180780 2.937863 5.084887 4.312470 5.944813    1205.455556
+validation   outlier 15 0.248708 0.337490 0.597809 0.488925 0.712322     215.477778
+    pooled clustered 20 2.338190 3.182802 3.368941 3.319854 3.416990    1671.891667
+    pooled euclidean 20 1.367147 1.881598 3.552825 3.035211 4.092501    1454.725000
+    pooled    linear 20 2.415336 3.228554 5.612706 4.838289 6.415198    1417.283333
+    pooled   outlier 20 0.238730 0.323480 0.578976 0.484786 0.678139     208.808333
+    cohort  matrices  cases  improved     mean   ci_low  ci_high  best_mean  best_improved
+  original        20    120       119 3.656029 3.247601 4.051015   2.312400             20
+validation        60    360       360 3.152473 2.899054 3.415599   2.118083             60
+    pooled        80    480       479 3.278362 3.042740 3.517438   2.166662             80
+    cohort     feature response      mean  count
+  original    baseline absolute  0.607894     20
+  original    baseline relative  0.594619     20
+  original         eta absolute  0.114056     20
+  original         eta relative  0.094286     20
+  original operational absolute  0.232315     20
+  original operational relative  0.228571     20
+  original  structural absolute  0.232315     20
+  original  structural relative  0.228571     20
+    pooled    baseline absolute  0.613777     80
+    pooled    baseline relative  0.595083     80
+    pooled         eta absolute -0.082430     80
+    pooled         eta relative -0.083571     80
+    pooled operational absolute  0.042755     80
+    pooled operational relative  0.048571     80
+    pooled  structural absolute  0.042755     80
+    pooled  structural relative  0.048571     80
+validation    baseline absolute  0.615739     60
+validation    baseline relative  0.595238     60
+validation         eta absolute -0.147925     60
+validation         eta relative -0.142857     60
+validation operational absolute -0.020431     60
+validation operational relative -0.011429     60
+validation  structural absolute -0.020431     60
+validation  structural relative -0.011429     60
+    cohort       feature response       rho  n
+  original mean_distance relative -0.264662 20
+  original mean_distance absolute  0.001504 20
+  original   sd_distance relative -0.694737 20
+  original   sd_distance absolute -0.514286 20
+  original            cv relative -0.603008 20
+  original            cv absolute -0.503759 20
+    pooled mean_distance relative -0.147632 80
+    pooled mean_distance absolute  0.374895 80
+    pooled   sd_distance relative -0.622433 80
+    pooled   sd_distance absolute -0.357501 80
+    pooled            cv relative -0.526559 80
+    pooled            cv absolute -0.485045 80
+validation mean_distance relative -0.102862 60
+validation mean_distance absolute  0.481689 60
+validation   sd_distance relative -0.600834 60
+validation   sd_distance absolute -0.322867 60
+validation            cv relative -0.493193 60
+validation            cv absolute -0.479911 60
+[{'n': 4, 'count': 6, 'mean': '4', 'variance': '4'}, {'n': 6, 'count': 720, 'mean': '12', 'variance': '4'}, {'n': 8, 'cls': 1, 'count': 31449600, 'mean': '24', 'variance': '24/5'}, {'n': 8, 'cls': 2, 'count': 31449600, 'mean': '24', 'variance': '24/5'}, {'n': 8, 'cls': 3, 'count': 31449600, 'mean': '24', 'variance': '24/5'}, {'n': 8, 'cls': 4, 'count': 31449600, 'mean': '24', 'variance': '24/5'}, {'n': 8, 'cls': 5, 'count': 31449600, 'mean': '24', 'variance': '24/5'}, {'n': 8, 'cls': 6, 'count': 31449600, 'mean': '24', 'variance': '24/5'}]
+    cohort     feature response  n      mean       low      high
+  original    baseline absolute 20  0.607894  0.508767  0.698989
+  original    baseline relative 20  0.594619  0.501637  0.677477
+  original         eta absolute 20  0.114056 -0.065944  0.276913
+  original         eta relative 20  0.094286 -0.080000  0.257143
+  original operational absolute 20  0.232315  0.075172  0.371429
+  original operational relative 20  0.228571  0.074286  0.368571
+  original  structural absolute 20  0.232315  0.080886  0.368594
+  original  structural relative 20  0.228571  0.071429  0.365714
+    pooled    baseline absolute 80  0.613777  0.548651  0.674849
+    pooled    baseline relative 80  0.595083  0.529998  0.655411
+    pooled         eta absolute 80 -0.082430 -0.173989  0.009031
+    pooled         eta relative 80 -0.083571 -0.170714  0.004286
+    pooled operational absolute 80  0.042755 -0.053150  0.138013
+    pooled operational relative 80  0.048571 -0.050000  0.145714
+    pooled  structural absolute 80  0.042755 -0.053190  0.139485
+    pooled  structural relative 80  0.048571 -0.049286  0.142857
+validation    baseline absolute 60  0.615739  0.539670  0.686668
+validation    baseline relative 60  0.595238  0.518095  0.666667
+validation         eta absolute 60 -0.147925 -0.242860 -0.048884
+validation         eta relative 60 -0.142857 -0.237143 -0.046667
+validation operational absolute 60 -0.020431 -0.135073  0.091395
+validation operational relative 60 -0.011429 -0.124762  0.100000
+validation  structural absolute 60 -0.020431 -0.130957  0.091376
+validation  structural relative 60 -0.011429 -0.127619  0.100000
+Extension witness and analysis audit completed.
