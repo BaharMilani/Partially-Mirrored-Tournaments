@@ -6,5 +6,7 @@ authors:
     given-names: Bahar
     orcid: "https://orcid.org/0000-0002-5295-4215"
     affiliation: "Bandırma Onyedi Eylül University"
-version: "1.0.0"
+version: "1.0.1"
 type: software
+license: MIT
+abstract: "Original source code is MIT; original synthetic data and research outputs are CC BY 4.0. See LICENSE_NOTICE.md for scope."

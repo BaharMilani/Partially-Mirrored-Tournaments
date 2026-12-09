@@ -32,4 +32,4 @@ On Linux/macOS use `python3.13 -m venv .venv` and `.venv/bin/python` instead. Th
 
 ## Citation and rights
 
-See `CITATION.cff`. Version 1.0.0 is prepared for publication; the GitHub release and Zenodo DOI have not yet been created. Original source code is licensed under MIT (`LICENSE`); original synthetic data and research outputs are licensed under CC BY 4.0 (`LICENSE-DATA`). See `LICENSE_NOTICE.md` for file scope and exclusions. Do not represent this subset as the full paper reproduction package.
+See `CITATION.cff`. Version 1.0.1 updates licensing and archival metadata; research data and computational results are unchanged from the initial release. Repository: https://github.com/BaharMilani/Partially-Mirrored-Tournaments. Consult the release-specific Zenodo record for its DOI. Original source code is licensed under MIT (`LICENSE`); original synthetic data and research outputs are licensed under CC BY 4.0 (`LICENSE-DATA`). See `LICENSE_NOTICE.md` for file scope and exclusions. Do not represent this subset as the full paper reproduction package.
